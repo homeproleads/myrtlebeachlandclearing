@@ -1,0 +1,172 @@
+"""Site config for myrtlebeachlandclearing.com (Myrtle Beach / Horry County, South Carolina) - land clearing, forestry mulching, stump removal."""
+
+HC_SW = ("Horry County Storm Water Permitting", "https://www.horrycountysc.gov/departments/stormwater/engineers/construction/storm-water-permitting/")
+HC_ORD = ("Horry County Stormwater Management and Sediment Control Ordinance", "https://horrycountysc.gov/media/uzqhn5z2/horry-county-ordinance-final-enacted-july-2017.pdf")
+HC_ZO = ("Horry County Zoning Ordinance, Article V tree preservation (Section 505)", "https://www.horrycountysc.gov/media/i0pfcm2o/appendix-b-zoning-ordinance-upated-912026.pdf")
+HC_ENC = ("Horry County Engineering encroachment permit", "https://www.horrycountysc.gov/media/lkjndavj/encroachment-permit-application-10252023-edit.pdf")
+SCFC = ("South Carolina Forestry Commission, fire and burning", "https://www.scfc.gov/protection/fire-burning/")
+DES_CGP = ("SC Department of Environmental Services, stormwater construction activities", "https://des.sc.gov/programs/bureau-water/stormwater/stormwater-construction-activities")
+LLR = ("South Carolina LLR license lookup", "https://verify.llronline.com/LicLookup/LookupMain.aspx")
+CLB = ("SC Contractor's Licensing Board licensure", "https://llr.sc.gov/clb/clb_licensure.aspx")
+
+LIVE_OAK = ("Horry County's zoning ordinance applies its Live Oak Standards to any property in Horry County, including single-family residential property: "
+            "it is unlawful to remove a Specimen Live Oak, meaning a live oak with a trunk diameter of 24 inches or more measured at breast height, without authorization, "
+            "which generally comes through a variance from the Zoning Board of Appeals or, for a diseased or dying tree certified by a certified arborist, from the Zoning Administrator.")
+
+UNINC = ("{n} is unincorporated, so Horry County rules apply. The county's stormwater ordinance counts clearing, tree removal, and grubbing as land disturbance. "
+         "It exempts construction of a single-family residence that is separately built and not part of multiple construction or a subdivision development approved under the ordinance, and minor land disturbance under one-half acre. "
+         "Timbering on forest land is exempt only when it is not being done in preparation for future land development, so clearing woods to build later can be treated differently from a timber harvest. "
+         "Even exempt work may not divert water onto adjacent property. " + LIVE_OAK)
+
+CONFIG = dict(
+  domain="myrtlebeachlandclearing.com",
+  name="Myrtle Beach Land Clearing",
+  city="Myrtle Beach", county="Horry County", state="South Carolina", state_abbr="SC",
+  phone_display="", phone_tel="",
+  form_subject="New Myrtle Beach land clearing lead",
+  contractor_plural="land clearing contractors", contractor_singular="land clearing contractor",
+  credential="licensed", audience="property owners",
+  service_label="Land Clearing", service_summary="lot and acreage clearing, forestry mulching, brush and underbrush removal, stump removal, storm debris cleanup, and clearing for driveways and fence lines",
+  home_title="Land Clearing in Myrtle Beach, SC | Lot Clearing, Forestry Mulching & Stump Removal Quotes",
+  home_desc="Get free quotes for land clearing, lot clearing, forestry mulching, brush removal, and stump removal in Myrtle Beach and Horry County, SC. Myrtle Beach Land Clearing is an independent referral service connecting property owners with local land clearing contractors.",
+  home_h1="Land Clearing, Forestry Mulching &amp; Stump Removal in Myrtle Beach, SC",
+  services_link_text="See Land Clearing Services",
+  cta_h2="Ready to Clear Your Land?",
+  area_h1_prefix="Land Clearing",
+  area_intro_h2="Land Clearing",
+  area_permit_h2="Clearing Rules, Protected Trees &amp; Burning",
+  details_placeholder="Acreage or lot size, trees and brush, stumps, what the land will be used for, debris disposal preference, access, anything else",
+  budget_options=["Under $2,500", "$2,500 - $5,000", "$5,000 - $15,000", "$15,000 - $30,000", "Over $30,000"],
+  license_footer="Contractor licensing can be verified with the South Carolina Department of Labor, Licensing and Regulation (LLR), including the Contractor's Licensing Board and the Residential Builders Commission.",
+  license_verify_phrase="verify each contractor's South Carolina license with LLR (the Contractor's Licensing Board or the Residential Builders Commission)",
+  hero_lead="Tell us what needs clearing and we'll connect you with local land clearing contractors who serve Myrtle Beach and nearby Horry County communities. Free quotes, no obligation.",
+  home_services_h2="Land Clearing Projects We Help Myrtle Beach-Area Owners Plan",
+  home_local_h2="What to Know Before Clearing Land in Horry County",
+  home_local_html="""<p>Clearing trees, brush, and stumps is land disturbance. Horry County's stormwater ordinance defines land changes to include clearing, tree removal, grubbing, stripping, grading, and excavating, so a clearing job can fall under stormwater rules even before any building starts.</p>
+<p>The county's Storm Water Permitting page says land disturbance of 10,000 square feet or more needs a stormwater permit unless exempt, while its basic criteria and the ordinance itself refer to one-half acre or more. The ordinance exempts construction of a single-family residence that is separately built and not part of multiple construction or a subdivision development, and minor land disturbance under one-half acre. It also exempts timbering on forest land for producing and harvesting timber, but only when that timbering is not being done in preparation for future land development. Because the thresholds are described differently in different places, confirm with Horry County Stormwater before clearing.</p>
+<p>Trees are a separate question. Under the county zoning ordinance, the Live Oak Standards apply to any property in Horry County, including single-family residential property, and it is unlawful to remove a Specimen Live Oak (a live oak 24 inches or more in diameter at breast height) without authorization. Individual single-family residential and duplex structures are exempt from the other tree preservation requirements, but not from the Live Oak protections. Cities such as Myrtle Beach, North Myrtle Beach, Conway, and Surfside Beach may have their own tree rules inside their limits.</p>
+<p>If cleared vegetation will be burned, the South Carolina Forestry Commission says state law requires notification before outdoor burning in unincorporated areas. For land clearing or construction burns adjacent to woods, brush, or grassland, the Forestry Commission must be notified before burning vegetative material, and those burns must comply with SC DES Regulation 61-62.2. The state notification law does not apply inside town or city limits, though city ordinances may regulate burning.</p>
+<p class="fine">Sources: <a href="https://www.horrycountysc.gov/departments/stormwater/engineers/construction/storm-water-permitting/" rel="nofollow noopener" target="_blank">Horry County Storm Water Permitting</a>; <a href="https://horrycountysc.gov/media/uzqhn5z2/horry-county-ordinance-final-enacted-july-2017.pdf" rel="nofollow noopener" target="_blank">Horry County Stormwater Management and Sediment Control Ordinance</a>; <a href="https://www.horrycountysc.gov/media/i0pfcm2o/appendix-b-zoning-ordinance-upated-912026.pdf" rel="nofollow noopener" target="_blank">Horry County Zoning Ordinance</a>; <a href="https://www.scfc.gov/protection/fire-burning/" rel="nofollow noopener" target="_blank">SC Forestry Commission, fire and burning</a>.</p>""",
+  cta_text="Send one request and get connected with a local land clearing contractor serving Myrtle Beach and Horry County.",
+  hire_cards=[
+    ("Check licensing", "South Carolina's Contractor's Licensing Board, part of LLR, licenses general contractors in classifications that include grading, and the Residential Builders Commission licenses and registers residential builders and specialty contractors. Ask what license the contractor holds and look it up with LLR."),
+    ("Ask for proof of insurance", "Request a current certificate of general liability insurance, and workers' compensation coverage where it applies. Tree felling and heavy equipment carry real risk to nearby structures."),
+    ("Define what stays and what goes", "Walk the property with the contractor and mark trees to keep, buffers, and property lines. Ask how trees to be saved will be protected from equipment and root damage."),
+    ("Spell out stumps and debris", "Compare written quotes that say whether stumps and roots will be removed or ground, whether brush will be mulched on site, hauled away, or burned, and who handles any permits or burn notifications."),
+  ],
+  project_types=["Lot clearing for a home or building", "Acreage / wooded land clearing", "Forestry mulching", "Brush / underbrush removal",
+                 "Stump removal / grinding", "Storm debris cleanup", "Driveway or fence line clearing"],
+  services=[
+    ("Lot Clearing", "Clearing trees, brush, and undergrowth from a residential lot so it can be used for a home, addition, shed, or yard. Ask which trees will be removed, how close equipment will work to property lines and structures, and how the lot will be left afterward."),
+    ("Acreage &amp; Wooded Land Clearing", "Clearing larger wooded parcels for homesites, pasture, recreation, or future use. On bigger tracts, ask whether selective clearing is an option so desirable trees can stay, and how timber or debris will be handled."),
+    ("Forestry Mulching", "Using a mulching machine to grind brush, saplings, and small trees into mulch that stays on the ground. It can reduce hauling, but larger trees and stumps may still need separate removal. Ask what size material the equipment can handle."),
+    ("Brush &amp; Underbrush Removal", "Removing overgrown brush, vines, and undergrowth from lots, yards, and fence lines while leaving larger trees. Useful for reclaiming neglected property or reducing vegetation near structures."),
+    ("Stump Removal &amp; Grinding", "Removing or grinding stumps and roots left after trees are cut. Leftover stumps and roots can interfere with mowing, grading, driveways, and foundations, so ask how deep stumps will be ground and whether holes will be filled."),
+    ("Storm Debris Cleanup", "Clearing fallen trees, limbs, and storm debris after hurricanes or severe storms. Ask whether the contractor hauls debris away and how damaged trees that are still standing will be assessed."),
+    ("Driveway &amp; Fence Line Clearing", "Clearing a path for a new driveway or along a fence line or property boundary. A driveway that connects to a county road or crosses a county right-of-way may need a Horry County encroachment permit."),
+  ],
+  services_title="Land Clearing Services in Myrtle Beach, SC: Lot Clearing, Forestry Mulching, Brush & Stump Removal",
+  services_desc="Compare lot clearing, acreage clearing, forestry mulching, brush removal, stump removal, storm debris cleanup, and driveway or fence line clearing in Myrtle Beach and Horry County, SC. Get connected with local land clearing contractors.",
+  services_lead="A plain-language guide to the land clearing projects Myrtle Beach and Horry County property owners commonly ask about. Myrtle Beach Land Clearing is an independent referral service that connects you with local contractors who do this work.",
+  services_extra_html="""<section class="svc"><h2>Before You Clear: Permits, Protected Trees, and Debris</h2>
+<p>Before clearing, find out whether the property is inside a city or in unincorporated Horry County, whether it is part of a subdivision with an approved stormwater and sediment control plan, and whether any live oaks on it could be Specimen Live Oaks protected by the county zoning ordinance. If the land is being cleared in preparation for future development, the ordinance's timbering exemption does not apply. Plan how debris will be handled: if it will be burned in an unincorporated area, the SC Forestry Commission says notification is required before outdoor burning.</p>
+<p class="fine">Sources: <a href="https://horrycountysc.gov/media/uzqhn5z2/horry-county-ordinance-final-enacted-july-2017.pdf" rel="nofollow noopener" target="_blank">Horry County Stormwater Management and Sediment Control Ordinance</a>; <a href="https://www.horrycountysc.gov/media/i0pfcm2o/appendix-b-zoning-ordinance-upated-912026.pdf" rel="nofollow noopener" target="_blank">Horry County Zoning Ordinance</a>; <a href="https://www.scfc.gov/protection/fire-burning/" rel="nofollow noopener" target="_blank">SC Forestry Commission, fire and burning</a>; <a href="https://www.horrycountysc.gov/media/lkjndavj/encroachment-permit-application-10252023-edit.pdf" rel="nofollow noopener" target="_blank">Horry County encroachment permit</a>.</p></section>""",
+  areas_title="Land Clearing Service Areas Around Myrtle Beach, SC | Horry County Lot Clearing & Mulching",
+  areas_desc="Land clearing, lot clearing, forestry mulching, brush and stump removal across Myrtle Beach, North Myrtle Beach, Conway, Carolina Forest, Socastee, Little River, Loris, and Aynor in Horry County, SC.",
+  areas_lead="Myrtle Beach Land Clearing connects property owners with local land clearing contractors across Myrtle Beach and Horry County. Choose your area for local notes on clearing rules, protected trees, and burning.",
+  areas=[
+    dict(slug="myrtle-beach", name="Myrtle Beach", county="Horry County",
+      intro="Myrtle Beach has established neighborhoods, infill lots, and wooded parcels inland toward Carolina Forest. Clearing here often means removing trees and heavy underbrush from a single lot while protecting nearby homes, fences, and trees that are meant to stay.",
+      permit="Inside Myrtle Beach city limits, the city handles permitting and may have its own tree rules, so check with the city before removing trees. Outside city limits, Horry County rules apply. " + LIVE_OAK,
+      permit_src=HC_ZO,
+      notes=["Confirm whether your property is inside Myrtle Beach city limits or in unincorporated Horry County.",
+             "On tight lots, ask how the crew will protect neighboring fences, driveways, and structures during tree removal.",
+             "Ask whether debris will be hauled away, since burning rules inside city limits can differ from unincorporated areas."]),
+    dict(slug="north-myrtle-beach", name="North Myrtle Beach", county="Horry County",
+      intro="North Myrtle Beach runs along the northern Grand Strand, with beach neighborhoods and wooded residential growth inland. Clearing projects range from overgrown residential lots to brush removal on larger parcels.",
+      permit="Inside North Myrtle Beach city limits, the city handles permitting and may have its own tree rules. Outside city limits, Horry County rules apply, including the county stormwater ordinance for land disturbance such as clearing and grubbing. " + LIVE_OAK,
+      permit_src=HC_SW,
+      notes=["Check whether your property is inside city limits or in unincorporated Horry County.",
+             "Ask how cleared vegetation will be disposed of and whether hauling is included.",
+             "Have large live oaks measured before clearing to see whether the county's Specimen Live Oak rules apply."]),
+    dict(slug="conway", name="Conway", county="Horry County",
+      intro="Conway is the Horry County seat on the Waccamaw River, surrounded by wooded rural parcels, newer subdivisions, and in-town neighborhoods. Clearing wooded land for a homesite, pasture, or driveway is a common first step outside the city.",
+      permit="Inside Conway city limits, the city handles permitting and may have its own tree rules. In unincorporated Horry County, the county stormwater ordinance applies to clearing, tree removal, and grubbing, with exemptions that include separately built single-family residences and minor disturbance under one-half acre. " + LIVE_OAK,
+      permit_src=HC_ORD,
+      notes=["Confirm whether your property is inside Conway city limits or in unincorporated Horry County.",
+             "On wooded rural parcels, ask whether forestry mulching or traditional clearing and hauling fits your plans.",
+             "Near the river or wetlands, ask whether any additional review applies before clearing."]),
+    dict(slug="carolina-forest", name="Carolina Forest", county="Horry County (unincorporated)",
+      intro="Carolina Forest is a large unincorporated master-planned area west of Myrtle Beach, with many neighborhoods and some remaining wooded tracts and undeveloped lots. Clearing here is often on individual lots, where HOA rules may add requirements.",
+      permit=UNINC.format(n="Carolina Forest"),
+      permit_src=HC_ZO,
+      notes=["Check HOA or architectural review rules before removing trees.",
+             "If your lot is in a subdivision, land disturbance must follow the stormwater and sediment control plan approved for that subdivision.",
+             "Ask the contractor to mark trees to keep before work starts."]),
+    dict(slug="socastee", name="Socastee", county="Horry County (unincorporated)",
+      intro="Socastee is an unincorporated community southwest of Myrtle Beach along the Intracoastal Waterway, with older neighborhoods, newer subdivisions, and wooded low-lying areas. Clearing projects can include overgrown lots, brush removal, and storm debris.",
+      permit=UNINC.format(n="Socastee"),
+      permit_src=HC_ORD,
+      notes=["Check whether wetlands or waterway buffers affect the area you plan to clear.",
+             "Ask how equipment access will work on wet or soft ground.",
+             "Plan debris disposal in advance, especially after storms."]),
+    dict(slug="little-river", name="Little River", county="Horry County (unincorporated)",
+      intro="Little River is an unincorporated community in northern Horry County near the North Carolina line, with waterfront neighborhoods, subdivisions, and wooded rural land. Clearing here can involve wooded homesites, brush removal, and clearing for driveways.",
+      permit=UNINC.format(n="Little River"),
+      permit_src=HC_ZO,
+      notes=["Near water, ask whether any additional coastal or wetland review applies before clearing.",
+             "If a new driveway will connect to a county road, ask about the county encroachment permit.",
+             "Ask whether stumps will be removed if you plan to build or grade later."]),
+    dict(slug="loris", name="Loris", county="Horry County",
+      intro="Loris is a small city in northwestern Horry County, surrounded by farmland, timberland, and rural homesites. Larger parcels here often need acreage clearing, brush removal, or fence line clearing.",
+      permit="Inside Loris city limits, the city handles permitting. Most surrounding property is unincorporated and falls under Horry County. The county stormwater ordinance exempts agricultural land uses, and exempts timbering on forest land only when it is not being done in preparation for future land development. " + LIVE_OAK,
+      permit_src=HC_ORD,
+      notes=["Confirm whether your parcel is inside Loris city limits or in unincorporated Horry County.",
+             "If cleared vegetation will be burned, notify the SC Forestry Commission first, as state law requires in unincorporated areas.",
+             "On former timber land, ask how stumps and slash will be handled."]),
+    dict(slug="aynor", name="Aynor", county="Horry County",
+      intro="Aynor is a small town in western Horry County surrounded by farms, timberland, and rural homesites. Land clearing here often involves larger acreage, overgrown fields and fence lines, and wooded homesites.",
+      permit="Inside Aynor town limits, the town handles permitting. Surrounding property is unincorporated and falls under Horry County. The county stormwater ordinance exempts agricultural land uses, and exempts timbering on forest land only when it is not being done in preparation for future land development. " + LIVE_OAK,
+      permit_src=HC_ORD,
+      notes=["Confirm whether your parcel is inside Aynor town limits or in unincorporated Horry County.",
+             "For fence line or field clearing, ask whether forestry mulching is a good fit.",
+             "If debris will be burned next to woods, brush, or grassland, the SC Forestry Commission says notification is required before a land clearing burn."]),
+  ],
+  faq_title="Land Clearing FAQ for Myrtle Beach & Horry County, SC: Permits, Live Oaks & Burning Debris",
+  faq_desc="Answers about stormwater rules for clearing, protected Specimen Live Oaks, burning cleared debris, and hiring land clearing contractors in Myrtle Beach and Horry County, South Carolina.",
+  faq_h1="Land Clearing FAQ: Myrtle Beach &amp; Horry County",
+  faq_lead="Common questions about permits, protected trees, debris burning, and hiring for land clearing in the Myrtle Beach area.",
+  faqs=lambda D: [
+    ("Do I need a permit to clear trees from my land in Horry County?",
+     "It depends on where the property is, how much land will be disturbed, and what the clearing is for. Horry County's stormwater ordinance treats clearing, tree removal, and grubbing as land disturbance. The county's Storm Water Permitting page says disturbance of 10,000 square feet or more needs a stormwater permit unless exempt, while its basic criteria and the ordinance refer to one-half acre or more. The ordinance exempts construction of a separately built single-family residence that is not part of multiple construction or a subdivision development, and minor land disturbance under one-half acre. Cities handle permitting inside their limits. Confirm with the permitting office for your address.",
+     [HC_SW, HC_ORD]),
+    ("Can I remove a large live oak?",
+     "Check first. Horry County's zoning ordinance applies its Live Oak Standards to any property in Horry County, including single-family residential property, and makes it unlawful to remove a Specimen Live Oak (a live oak 24 inches or more in diameter at breast height) without authorization. Authorization generally comes through a variance from the Zoning Board of Appeals, or from the Zoning Administrator when a certified arborist certifies the tree is diseased or dying. Cities may have their own tree rules.",
+     [HC_ZO]),
+    ("Does the timbering exemption cover clearing land to build on?",
+     "Not if the timbering is done in preparation for future land development. The Horry County stormwater ordinance exempts land disturbance on forest land for producing and harvesting timber and timber products when the SC Forestry Commission's forestry best management practices are used, but only when the timbering is not being performed in preparation for future land development.",
+     [HC_ORD]),
+    ("Can I burn the brush and trees that are cleared?",
+     "Possibly, but rules apply. The SC Forestry Commission says state law requires notification before outdoor burning in unincorporated areas. For land clearing or construction burns adjacent to woods, brush, or grassland, the Forestry Commission must be notified before burning vegetative material, and those burns must comply with SC DES Regulation 61-62.2. The state notification law does not apply inside town or city limits, but city ordinances may regulate burning.",
+     [SCFC]),
+    ("Do larger clearing projects need a state stormwater permit?",
+     "They can. The SC Department of Environmental Services says construction activities such as clearing, grading, excavating, and filling that disturb one acre or more, or less than one acre within a larger common plan of development, must be permitted, as must certain construction activities within a half mile of a receiving water in the Coastal Zone. Horry is one of the coastal counties where a Coastal Zone Consistency determination is required for state stormwater permit coverage.",
+     [DES_CGP]),
+    ("Is Myrtle Beach Land Clearing a contractor?",
+     "No. " + D + " We do not perform clearing, mulching, or stump removal, and we do not provide quotes ourselves. Contractors you are connected with set their own prices and terms.",
+     []),
+    ("How do I check a land clearing contractor's license?",
+     "South Carolina contractor licensing is handled by the Department of Labor, Licensing and Regulation (LLR). The Contractor's Licensing Board licenses general contractors in classifications that include grading, and the Residential Builders Commission licenses and registers residential builders and specialty contractors. Ask for the license or registration and verify it through LLR's online lookup.",
+     [CLB, LLR]),
+    ("What does it cost to use this referral service?",
+     "Nothing. Requesting quotes through this site is free for property owners.",
+     []),
+  ],
+  cost_html="",
+  theme=dict(primary="#3b5323", primary_light="#6b8e3a", css_replacements=[
+    ("#0b6e8a", "#3b5323"), ("#084f64", "#2a3d18"), ("#19a7c9", "#6b8e3a"), ("#e6f5f8", "#eef3e6"),
+    ("#0a8aa8", "#55752f"), ("#9fd8e6", "#c8d9a8"), ("#eaf6f9", "#f2f6ea"), ("#102a33", "#1f2a15"),
+    ("#173a45", "#2c3a1e"), ("#bfe6f0", "#d6e4bd"), ("#d6e3e7", "#e0e6d6")]),
+  favicon_svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#3b5323"/><path d="M10 48h44" stroke="#f3efe6" stroke-width="4" stroke-linecap="round"/><path d="M32 12 20 32h7l-8 12h26l-8-12h7z" fill="#d9c27a"/><rect x="29" y="42" width="6" height="7" fill="#8a5a2b"/></svg>\n',
+  og_line1="Land Clearing & Forestry Mulching",
+)
